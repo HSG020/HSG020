@@ -7,16 +7,19 @@ My philosophy is simple:
 
 ---
 
-## Featured Open-Source Projects
+## Featured Open-Source Projects (9 Live MIT Tools & Suites)
 
 | Project | What It Does | Live / Highlights |
 | :--- | :--- | :--- |
 | [**`390-micro-apps`**](https://github.com/HSG020/390-micro-apps) | **390 zero-dependency, bilingual interactive micro-apps** built with physical metaphors (zipper bank reconciliation, breaker-panel RBAC, sundial stand-ups, school-bus safety check, and 386 more). | [Try all 390 live →](https://demo.kanyebow.com/) |
 | [**`ats-delta`**](https://github.com/HSG020/ats-delta) | **`$0`-proxy Python engine + MCP Server + Obsidian Terminal** polling **1,358 companies / 168,753 live tech jobs** from Greenhouse, Ashby, Lever & SmartRecruiters. | [Live Terminal →](https://ats-delta-terminal.kanyewestbow.workers.dev) |
-| [**`agent-deadman-watch`**](https://github.com/HSG020/agent-deadman-watch) | **`<30MB` pure-stdlib AI Agent dead-man's switch** with 5 zero-LLM contract checks, infinite-loop SHA-256 detection & Feishu/WeCom/Webhook alerts. | Pure Python + SQLite WAL |
+| [**`agent-cast`**](https://github.com/HSG020/agent-cast) | **Multi-model coding agent orchestrator** (Codex / Claude / Gemini peer review & red-team loops) with fail-closed zero-token local quota guard. | Pure Python stdlib |
+| [**`agent-deadman-watch`**](https://github.com/HSG020/agent-deadman-watch) | **`<30MB` pure-stdlib AI Agent dead-man's switch** with 5 zero-LLM contract checks, infinite-loop SHA-256 detection & Feishu/WeCom/Webhook alerts. | SQLite WAL · 6/6 E2E |
+| [**`video-preflight`**](https://github.com/HSG020/video-preflight) | **0.1s deterministic pre-flight linter** for AI video prompts & scripts (catches AI slop, slow-mo traps, safety triggers & TTS traps before burning credits). | Exit `0` / `2` CI-ready |
 | [**`x-read`**](https://github.com/HSG020/x-read) | **Login-free, zero-API-key X/Twitter reader CLI** — feed posts, long-form X Articles & threads straight into AI coding agents. | Single-file stdlib CLI |
 | [**`boss-demo-cockpit`**](https://github.com/HSG020/boss-demo-cockpit) | **Zero-upload offline business anomaly cockpit** — drag & drop any messy CSV to flag negative margins, overdue cash & print an A4 executive briefing. | 100% client-side privacy |
-| [**`usb-license-kit`**](https://github.com/HSG020/usb-license-kit) | **Ed25519 air-gapped hardware-bound licensing** + fake-capacity USB flash drive audit kit. | Air-gapped & tested |
+| [**`feishu-pdf-sidebar-plugin`**](https://github.com/HSG020/feishu-pdf-sidebar-plugin) | **Feishu / Lark Bitable sidebar plugin** exporting print-ready Chinese A4 quotations & contracts with RMB uppercase & seal slot. | React 18 + TS + Vite |
+| [**`usb-license-kit`**](https://github.com/HSG020/usb-license-kit) | **Ed25519 air-gapped hardware-bound licensing** + fake-capacity USB flash drive SHA-256 audit kit. | RFC8032 cross-verified |
 
 ---
 
