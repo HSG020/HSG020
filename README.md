@@ -7,7 +7,7 @@ My philosophy is simple:
 
 ---
 
-## Featured Open-Source Projects (10 Live Public Repos)
+## Featured Open-Source Projects (11 Live Public Repos)
 
 | Project | What It Does | Live / Highlights |
 | :--- | :--- | :--- |
@@ -20,6 +20,7 @@ My philosophy is simple:
 | [**`boss-demo-cockpit`**](https://github.com/HSG020/boss-demo-cockpit) | **Zero-upload offline business anomaly cockpit** — drag & drop any messy CSV to flag negative margins, overdue cash & print an A4 executive briefing. | 100% client-side privacy |
 | [**`feishu-pdf-sidebar-plugin`**](https://github.com/HSG020/feishu-pdf-sidebar-plugin) | **Feishu / Lark Bitable sidebar plugin** exporting print-ready Chinese A4 quotations & contracts with RMB uppercase & seal slot. | React 18 + TS + Vite |
 | [**`usb-license-kit`**](https://github.com/HSG020/usb-license-kit) | **Ed25519 air-gapped hardware-bound licensing** + fake-capacity USB flash drive SHA-256 audit kit. | RFC8032 cross-verified |
+| [**`shopify-flatsize-ai`**](https://github.com/HSG020/shopify-flatsize-ai) | **3.7KB zero-dependency Shopify garment flat-size & interactive SVG measurement widget** — cuts apparel return rates with instant visual sizing. | 3.7KB gzip · 9/9 tests |
 | [**`awesome-ai-video-production`**](https://github.com/HSG020/awesome-ai-video-production) | **Curated collection** of tools, workflows, and prompt systems for AI-powered video production. | ★1 · Curated list |
 
 ---
