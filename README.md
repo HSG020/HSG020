@@ -5,6 +5,10 @@
 My philosophy is simple:
 > **Open-source the small, useful, annoying-to-build tools for free — and focus my studio on solving expensive, high-leverage problems.**
 
+### Ready-to-Install AI Agent Skills (Agensi.io Storefront)
+Want packaged, security-scanned `SKILL.md` editions with worked examples, visual playbooks, and 1-click install for Claude Code, Codex CLI, Cursor, and Gemini CLI?
+👉 [**Browse all 13 skills & bundles on Agensi.io →**](https://www.agensi.io/r/KANYEBOW?to=/creators/kanye-bow&utm_source=github)
+
 ---
 
 ## Featured Open-Source Projects (11 Live Public Repos)
